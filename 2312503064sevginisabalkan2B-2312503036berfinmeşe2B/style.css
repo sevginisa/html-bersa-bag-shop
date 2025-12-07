@@ -1,0 +1,78 @@
+
+
+
+
+ul{
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+ul#main li{
+    float: left;
+    position: relative;
+    width: 150px;
+}
+ul#main li ul{
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 40px;
+}
+ul li a{
+    display: block;
+    width: 150px;
+    height: 40px;
+   text-align: center;
+   line-height: 40px;
+   color:rgb(22, 23, 23);
+   text-decoration: none;
+
+}
+
+ul li a:hover{
+    background-color: rgb(243, 243, 243);
+}
+ul#main li:hover ul{
+    display: block;
+}
+h1{ 
+    font-style:italic;
+}
+#sev {
+    width: 500px; 
+    height: 600px;
+    transition: transform 0.3s ease;
+}
+
+
+#sev:hover {
+    transform: scale(1.2); 
+}
+
+#berf {
+    width: 50px; 
+    height: 50px;
+    transition: transform 0.3s ease; 
+}
+
+
+#berf:hover {
+    transform: scale(1.2); 
+}
+.menu {
+    display: flex;
+    justify-content: center; 
+    gap: 30px; 
+  }
+  
+  .menu a {
+    text-decoration: none; 
+    color: black; 
+    font-size: 25px; 
+  }
+  
+  .menu a:hover {
+    color: gray; 
+  }  
+
+ 
